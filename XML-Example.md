@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Elements>
+	<Element>
+		<Name>Dipole</Name>
+		<Parameters>12;24;</Parameters>
+		<Simulation>Sys</Simulation>
+	</Element>
+	<Element>
+		<Name>Dipole</Name>
+		<Parameters>46;573;</Parameters>
+		<Simulation></Simulation>
+	</Element>
+	<Element>
+		<Name>Quadrupole</Name>
+		<Parameters>4;5;</Parameters>
+		<Simulation>Sys</Simulation>
+	</Element>
+	<Element>
+		<Name>Quadrupole</Name>
+		<Parameters>11;31.2;</Parameters>
+		<Simulation></Simulation>
+	</Element>
+</Elements>
